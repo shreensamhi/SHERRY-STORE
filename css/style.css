@@ -1,0 +1,14 @@
+header{
+  background-color: #fff1e8;
+}
+h1{
+  color: #ad4e4e;
+}
+.btn,.btn:hover{
+  background-color: #ad4e4e;
+  color: white;
+}
+.form-control:focus{
+  border: 0;
+  box-shadow: 0 0 0 .25rem rgba(173, 78, 78, .5);
+}

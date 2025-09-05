@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURD</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+  
+<main>
+  <header>
+    <div class="container overflow-auto py-5">
+    <h1 class="text-center text-uppercase">Sherry Store</h1>
+    <div class="row">
+      <div class="col-lg-6 col-md-12">
+      <div class="form-floating mb-3 mt-5">
+        <input type="text" class="form-control" oninput="validateForm(this)" id="dressName" placeholder="dressName">
+        <div class="alert alert-danger py-2 mt-2 d-none"><p>Name must start with a capital letter and be 4–20 characters.</p></div>
+        <label for="dressName">Dress Name</label>
+      </div>
+      <div class="form-floating mb-3">
+        <input type="number" class="form-control" oninput="validateForm(this)" id="dressCode" placeholder="dressCode">
+        <div class="alert alert-danger py-2 mt-2 d-none"><p>Code must be a number between 3 and 8 digits.</p></div>
+        <label for="dressCode">Dress Code</label>
+      </div>
+      <div class="form-floating mb-3">
+        <input type="number" class="form-control" oninput="validateForm(this)" id="dressPrice" placeholder="dressPrice">
+        <div class="alert alert-danger py-2 mt-2 d-none"><p>Price must be between 100 and 100000.</p></div>
+        <label for="dressPrice">Dress Price</label>
+      </div>
+      <div class="form-floating mb-3">
+        <input type="text" class="form-control" oninput="validateForm(this)" id="dressDiscription" placeholder="dressDiscription">
+        <div class="alert alert-danger py-2 mt-2 d-none"><p>Description must be 4–300 characters.</p></div>
+        <label for="dressDiscription">Dress Discription</label>
+      </div>
+      <div class="form-floating mb-3">
+        <input type="file" class="form-control" oninput="validateForm(this)" id="dressImage" placeholder="dressImage">
+        <div class="alert alert-danger py-2 mt-2 d-none"><p>Image must be a .jpeg, .png, .svg, or .jpg file.</p></div>
+        <label for="dressImage">Dress Image</label>
+      </div>
+      <button onclick="addDress()" class="btn" id="addBtn">Add Dress</button>
+      <div class="alert alert-danger py-2 mt-2 d-none"><p>Can Add Any Dresses check your input value</p></div>
+      <button onclick="Update()" class="d-none btn bg-success" id="saveBtn">Save</button>
+      </div>
+      <div class="col-lg-6 col-md-12 pt-5">
+        <picture><img src="imgs/logo1.png" class="w-100" alt=""></picture>
+      </div>
+    </div>
+    </div>
+  </header>
+  <section id="cards">
+    <div class="container py-5">
+      <input type="search" id="searchDressInput" class="mb-5 w-100 border-0 rounded-1 bg-secondary bg-opacity-25 p-3 form-control" oninput="searchDress()" placeholder="Search...">
+      <div id="rowData" class="row gy-5">
+    
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+
+
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/java.js"></script>
+</body>
+</html>
